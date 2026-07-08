@@ -1,0 +1,356 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ---------------------------------------------------------------------------
+ * JanMitra AI Design System — theme tokens
+ * Source of truth: Stitch project "Markdown Design System" (Material 3 style).
+ * Light/dark values live on :root/.dark; Tailwind utilities read them via
+ * @theme inline so every color is theme-aware automatically.
+ * ------------------------------------------------------------------------- */
+
+:root {
+  /* Brand */
+  --primary: #3525cd;
+  --on-primary: #ffffff;
+  --primary-container: #4f46e5;
+  --on-primary-container: #dad7ff;
+  --primary-fixed: #e2dfff;
+  --primary-fixed-dim: #c3c0ff;
+  --inverse-primary: #c3c0ff;
+
+  --secondary: #006c49;
+  --on-secondary: #ffffff;
+  --secondary-container: #6cf8bb;
+  --on-secondary-container: #00714d;
+  --secondary-fixed-dim: #4edea3;
+
+  --tertiary: #7e3000;
+  --on-tertiary: #ffffff;
+  --tertiary-container: #a44100;
+  --on-tertiary-container: #ffd2be;
+
+  --accent: #0ea5e9;
+
+  /* Surfaces */
+  --background: #fcf8ff;
+  --on-background: #1b1b24;
+  --surface: #fcf8ff;
+  --on-surface: #1b1b24;
+  --surface-variant: #e4e1ee;
+  --on-surface-variant: #464555;
+  --surface-dim: #dcd8e5;
+  --surface-bright: #fcf8ff;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f5f2ff;
+  --surface-container: #f0ecf9;
+  --surface-container-high: #eae6f4;
+  --surface-container-highest: #e4e1ee;
+  --inverse-surface: #302f39;
+  --inverse-on-surface: #f3effc;
+  --surface-tint: #4d44e3;
+
+  /* Outline */
+  --outline: #777587;
+  --outline-variant: #c7c4d8;
+
+  /* Feedback */
+  --error: #ba1a1a;
+  --on-error: #ffffff;
+  --error-container: #ffdad6;
+  --on-error-container: #93000a;
+
+  /* Status / priority */
+  --priority-critical: #dc2626;
+  --priority-high: #ea580c;
+  --priority-medium: #f59e0b;
+  --priority-low: #22c55e;
+  --priority-completed: #16a34a;
+
+  /* Governance sectors */
+  --sector-healthcare: #ef4444;
+  --sector-roads: #f59e0b;
+  --sector-water: #06b6d4;
+  --sector-education: #8b5cf6;
+  --sector-infrastructure: #6366f1;
+  --sector-agriculture: #10b981;
+  --sector-environment: #22c55e;
+  --sector-public-safety: #ec4899;
+
+  /* shadcn/ui compatibility aliases */
+  --border: #c7c4d8;
+  --input: #c7c4d8;
+  --ring: #3525cd;
+  --muted: #f0ecf9;
+  --muted-foreground: #464555;
+  --card: #ffffff;
+  --card-foreground: #1b1b24;
+  --popover: #ffffff;
+  --popover-foreground: #1b1b24;
+
+  --radius: 0.5rem;
+}
+
+.dark {
+  --primary: #c3c0ff;
+  --on-primary: #201093;
+  --primary-container: #4f46e5;
+  --on-primary-container: #e2dfff;
+  --primary-fixed: #e2dfff;
+  --primary-fixed-dim: #c3c0ff;
+  --inverse-primary: #3525cd;
+
+  --secondary: #4edea3;
+  --on-secondary: #003824;
+  --secondary-container: #005236;
+  --on-secondary-container: #6cf8bb;
+  --secondary-fixed-dim: #4edea3;
+
+  --tertiary: #ffb695;
+  --on-tertiary: #521e00;
+  --tertiary-container: #a44100;
+  --on-tertiary-container: #ffd2be;
+
+  --accent: #38bdf8;
+
+  --background: #131318;
+  --on-background: #e5e1e9;
+  --surface: #131318;
+  --on-surface: #e5e1e9;
+  --surface-variant: #464555;
+  --on-surface-variant: #c7c4d8;
+  --surface-dim: #131318;
+  --surface-bright: #39383f;
+  --surface-container-lowest: #0e0e13;
+  --surface-container-low: #1b1b21;
+  --surface-container: #1f1f27;
+  --surface-container-high: #2a2932;
+  --surface-container-highest: #35343e;
+  --inverse-surface: #e5e1e9;
+  --inverse-on-surface: #302f39;
+  --surface-tint: #c3c0ff;
+
+  --outline: #918f9f;
+  --outline-variant: #464555;
+
+  --error: #ffb4ab;
+  --on-error: #690005;
+  --error-container: #93000a;
+  --on-error-container: #ffdad6;
+
+  --border: #464555;
+  --input: #464555;
+  --ring: #c3c0ff;
+  --muted: #1f1f27;
+  --muted-foreground: #c7c4d8;
+  --card: #1b1b21;
+  --card-foreground: #e5e1e9;
+  --popover: #1b1b21;
+  --popover-foreground: #e5e1e9;
+}
+
+@theme inline {
+  /* ---- Colors ---- */
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary-container: var(--on-primary-container);
+  --color-primary-fixed: var(--primary-fixed);
+  --color-primary-fixed-dim: var(--primary-fixed-dim);
+  --color-inverse-primary: var(--inverse-primary);
+
+  --color-secondary: var(--secondary);
+  --color-on-secondary: var(--on-secondary);
+  --color-secondary-container: var(--secondary-container);
+  --color-on-secondary-container: var(--on-secondary-container);
+  --color-secondary-fixed-dim: var(--secondary-fixed-dim);
+
+  --color-tertiary: var(--tertiary);
+  --color-on-tertiary: var(--on-tertiary);
+  --color-tertiary-container: var(--tertiary-container);
+  --color-on-tertiary-container: var(--on-tertiary-container);
+
+  --color-accent: var(--accent);
+
+  --color-background: var(--background);
+  --color-on-background: var(--on-background);
+  --color-surface: var(--surface);
+  --color-on-surface: var(--on-surface);
+  --color-surface-variant: var(--surface-variant);
+  --color-on-surface-variant: var(--on-surface-variant);
+  --color-surface-dim: var(--surface-dim);
+  --color-surface-bright: var(--surface-bright);
+  --color-surface-container-lowest: var(--surface-container-lowest);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-high: var(--surface-container-high);
+  --color-surface-container-highest: var(--surface-container-highest);
+  --color-inverse-surface: var(--inverse-surface);
+  --color-inverse-on-surface: var(--inverse-on-surface);
+  --color-surface-tint: var(--surface-tint);
+
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+
+  --color-error: var(--error);
+  --color-on-error: var(--on-error);
+  --color-error-container: var(--error-container);
+  --color-on-error-container: var(--on-error-container);
+
+  --color-priority-critical: var(--priority-critical);
+  --color-priority-high: var(--priority-high);
+  --color-priority-medium: var(--priority-medium);
+  --color-priority-low: var(--priority-low);
+  --color-priority-completed: var(--priority-completed);
+
+  --color-sector-healthcare: var(--sector-healthcare);
+  --color-sector-roads: var(--sector-roads);
+  --color-sector-water: var(--sector-water);
+  --color-sector-education: var(--sector-education);
+  --color-sector-infrastructure: var(--sector-infrastructure);
+  --color-sector-agriculture: var(--sector-agriculture);
+  --color-sector-environment: var(--sector-environment);
+  --color-sector-public-safety: var(--sector-public-safety);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  /* ---- Typography ---- */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --text-display-lg: 3.5rem;
+  --text-display-lg--line-height: 4rem;
+  --text-display-lg--font-weight: 700;
+  --text-display-md: 3rem;
+  --text-display-md--line-height: 3.5rem;
+  --text-display-md--font-weight: 700;
+  --text-headline-lg: 2rem;
+  --text-headline-lg--line-height: 2.5rem;
+  --text-headline-lg--font-weight: 600;
+  --text-headline-md: 1.5rem;
+  --text-headline-md--line-height: 2rem;
+  --text-headline-md--font-weight: 600;
+  --text-headline-sm: 1.25rem;
+  --text-headline-sm--line-height: 1.75rem;
+  --text-headline-sm--font-weight: 600;
+  --text-body-lg: 1rem;
+  --text-body-lg--line-height: 1.5rem;
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.25rem;
+  --text-label-md: 0.8125rem;
+  --text-label-md--line-height: 1rem;
+  --text-label-md--font-weight: 500;
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 1rem;
+  --text-label-sm--font-weight: 500;
+
+  /* ---- Radius ---- */
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  /* ---- Elevation ---- */
+  --shadow-elevation-1: 0 1px 2px 0 rgb(27 27 36 / 0.05);
+  --shadow-elevation-2: 0 2px 8px -1px rgb(27 27 36 / 0.08);
+  --shadow-elevation-3: 0 4px 24px 0 rgb(0 0 0 / 0.04);
+  --shadow-elevation-4: 0 12px 32px -8px rgb(27 27 36 / 0.16);
+  --shadow-elevation-5: 0 24px 64px -16px rgb(27 27 36 / 0.24);
+
+  /* ---- Motion ---- */
+  --ease-emphasized: cubic-bezier(0.2, 0, 0, 1);
+  --animate-fade-in-up: fade-in-up 0.6s var(--ease-emphasized) both;
+  --animate-pulse-dot: pulse-dot 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+
+  /* ---- Breakpoints & containers ---- */
+  --breakpoint-3xl: 120rem;
+  --container-8xl: 88rem;
+}
+
+/*
+ * Spacing uses Tailwind's default 0.25rem scale. The Stitch tokens map to:
+ * xs=1 (4px) · sm=2 (8px) · md=4 (16px) · lg=6 (24px) · xl=8 (32px).
+ * (Named --spacing-* tokens are avoided: they shadow the --container-* scale
+ * and silently break max-w-sm/2xl and friends in Tailwind v4.)
+ */
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background font-sans text-on-background antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading;
+  }
+
+  ::selection {
+    @apply bg-primary-container text-on-primary-container;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-ring;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility glass-panel {
+  background: color-mix(in srgb, var(--surface-container-lowest) 70%, transparent);
+  backdrop-filter: blur(16px);
+  border: 1px solid color-mix(in srgb, var(--surface-container-lowest) 40%, transparent);
+  box-shadow: var(--shadow-elevation-3);
+}

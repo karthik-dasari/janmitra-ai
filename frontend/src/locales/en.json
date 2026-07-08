@@ -1,0 +1,63 @@
+{
+  "common": {
+    "appName": "JanMitra AI",
+    "skipToContent": "Skip to main content",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "comingSoon": "Coming soon",
+    "backHome": "Back to home"
+  },
+  "landing": {
+    "nav": {
+      "product": "Product",
+      "features": "Features",
+      "caseStudies": "Case Studies",
+      "security": "Security",
+      "faq": "FAQ",
+      "login": "Login",
+      "getStarted": "Get Started"
+    },
+    "hero": {
+      "badge": "Introducing JanMitra AI 2.0",
+      "titleLead": "AI That Helps Governments Build",
+      "titleHighlight": "Better Communities.",
+      "subtitle": "Transform citizen feedback, government data, and AI intelligence into smarter decisions, faster project execution, and measurable public impact.",
+      "launchPlatform": "Launch Platform",
+      "watchDemo": "Watch Demo",
+      "previewLabel": "Product preview of the JanMitra AI governance dashboard"
+    },
+    "dashboard": {
+      "activeIssues": "Active Issues",
+      "activeIssuesValue": "1,245",
+      "budgetUsed": "Budget Used",
+      "budgetUsedValue": "64%",
+      "sentiment": "Sentiment",
+      "sentimentValue": "Positive",
+      "aiMessage": "AI: \"Water pressure drop detected in Sector 4. Recommend dispatching team.\"",
+      "approveAction": "Approve Action",
+      "mapAlt": "City heatmap showing citizen issue density across New Delhi districts"
+    },
+    "footer": {
+      "tagline": "© {year} JanMitra AI. Empowering Governance through Responsible Intelligence.",
+      "legal": "Legal",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfService": "Terms of Service",
+      "ethics": "Ethics",
+      "aiEthicsFramework": "AI Ethics Framework",
+      "accessibility": "Accessibility",
+      "support": "Support",
+      "contactSupport": "Contact Support",
+      "website": "JanMitra on the web",
+      "share": "Share JanMitra"
+    }
+  },
+  "errors": {
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The page you are looking for does not exist or has been moved.",
+    "unauthorizedTitle": "Access restricted",
+    "unauthorizedBody": "You do not have permission to view this page. Contact your administrator if you believe this is a mistake.",
+    "genericTitle": "Something went wrong",
+    "genericBody": "An unexpected error occurred. Please try again.",
+    "retry": "Try again"
+  }
+}
